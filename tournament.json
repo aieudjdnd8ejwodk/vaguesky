@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-05T00:50:17+09:00",
+ "updatedAt": "2026-12-06T01:08:49+09:00",
  "tournament": {
   "id": "vaguesky-2v2-2027",
   "name": "Vague Sky 2v2【2027】",
@@ -117,8 +117,8 @@
    "status": "active"
   },
   {
-   "id": "t1578392316526460978",
-   "name": "tomamero",
+   "id": "t1578622680993898617",
+   "name": "因数分解",
    "seed": null,
    "status": "active"
   }
