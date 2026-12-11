@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-06T01:08:49+09:00",
+ "updatedAt": "2026-12-11T16:06:09+09:00",
  "tournament": {
   "id": "vaguesky-2v2-2027",
   "name": "Vague Sky 2v2【2027】",
@@ -23,12 +23,6 @@
   {
    "id": "t1566330381823901696",
    "name": "Duality",
-   "seed": null,
-   "status": "active"
-  },
-  {
-   "id": "t1566380215431725056",
-   "name": "BlowJP",
    "seed": null,
    "status": "active"
   },
@@ -119,6 +113,12 @@
   {
    "id": "t1578622680993898617",
    "name": "因数分解",
+   "seed": null,
+   "status": "active"
+  },
+  {
+   "id": "t1579099502009127043",
+   "name": "猫好き",
    "seed": null,
    "status": "active"
   }
