@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-13T01:04:46+09:00",
+ "updatedAt": "2026-12-15T04:44:58+09:00",
  "tournament": {
   "id": "vaguesky-2v2-2027",
   "name": "Vague Sky 2v2【2027】",
@@ -131,6 +131,12 @@
   {
    "id": "t1581193134111457310",
    "name": "atamananinu",
+   "seed": null,
+   "status": "active"
+  },
+  {
+   "id": "t1581693848541995018",
+   "name": "ゆかまる可愛すぎ",
    "seed": null,
    "status": "active"
   }
